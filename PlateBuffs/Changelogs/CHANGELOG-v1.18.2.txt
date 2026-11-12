@@ -1,0 +1,3 @@
+PlateBuffs v1.18.2
+
+- Release details unavailable.
